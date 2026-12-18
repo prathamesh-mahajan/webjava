@@ -1,0 +1,6 @@
+com/sunbeam/entities/ProductCategory.class
+com/sunbeam/dao/ProductDaoImpl.class
+com/sunbeam/utils/HibernateUtils.class
+com/sunbeam/tester/TestHibernate.class
+com/sunbeam/dao/ProductDao.class
+com/sunbeam/entities/Product.class
